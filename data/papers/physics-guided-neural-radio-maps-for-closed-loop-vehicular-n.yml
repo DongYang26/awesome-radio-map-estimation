@@ -1,0 +1,27 @@
+id: physics-guided-neural-radio-maps-for-closed-loop-vehicular-n
+title: PHYSICS-GUIDED NEURAL RADIO MAPS FOR CLOSED-LOOP VEHICULAR NETWORK DIGITAL TWINS
+authors:
+  - I. Fesiuk
+  - T. Maksymyuk
+year: 2026
+venue: Infocommunication technologies and electronic engineering
+abstract: Considering the importance of communications for driving safety, autonomous vehicles are evaluated today in co-simulation platforms that pair a photorealistic driving simulator with a discrete-event network simulator. However, the driving simulator models every building, whereas the network simulator typically does not, since its radio channel is a statistical function of distance alone, so that a warning transmitted across an open square and one transmitted through a city block are received with the same probability. In this paper, we propose a novel physics-guided neural radio map that serves as the wireless propagation model of the intelligent transportation system digital twin. The building geometry extracted from the driving world is used as an environmental constraint for the wireless network simulation in ns-3, which is further extended by a neural network surrogate trained with residual damping and a reciprocity constraint to learn the signal propagation behavior from sparse measurements. The proposed approach is based on training the model on a sparse virtual measurement experiment synthesized from the building geometry extracted by the running driving simulator and deploying it as a precomputed four-dimensional table, which enables real-time execution of the vehicle-to-everything (V2X) channels in the CARLA and ns-3 co-simulation. Simulation results for the CARLA Town10 scene coupled with ns-3 show that the proposed approach allows us to reach the accuracy of the strongest neural baseline with several times fewer links at every experiment size from 40 to 5000 links, even when the reference channel cannot be expressed by the physical model and the measurement experiment is realistically constrained. In addition, the learned field remains nearly reciprocal, with a reciprocity violation of only 0.92 dB RMS against 4.9–7.1 dB for the multilayer perceptron (MLP) baselines and 21 dB for the black-box model and reaches a coverage intersection over union (IoU) of 0.91 against 0.86 for the best MLP, while the deployed table answers a path-loss query independently of network size and model depth.
+tldr: ''    # TODO: maintainer verify
+links:
+  pdf: https://science.lpnu.ua/sites/default/files/journal-paper/2026/oct/44796/paper1fesiukmaksymyuk.pdf
+  doi: 10.23939/ictee2026.02.001
+subfield: pathloss-prediction  # TODO: maintainer verify
+method_family: learning-based  # TODO: maintainer verify
+method_detail:
+  - other  # TODO: maintainer verify
+task:
+  - pathloss-prediction  # TODO: maintainer verify
+  - REM-construction  # TODO: maintainer verify
+input_modality: sparse-measurements  # TODO: maintainer verify
+environment: outdoor  # TODO: maintainer verify
+dimensionality: 2D  # TODO: maintainer verify
+supervision: supervised  # TODO: maintainer verify
+is_milestone: false  # TODO: maintainer verify
+tags: []  # TODO: maintainer verify
+# first_affiliation:  # TODO: maintainer verify — first author's institution id from data/institutions.yml (Atlas map)
+added_date: '2026-12-07'

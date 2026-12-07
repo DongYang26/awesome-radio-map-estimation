@@ -1,0 +1,30 @@
+id: learning-radio-maps-via-graph-transformer-for-user-centric-c
+title: Learning Radio Maps via Graph Transformer for User-Centric Cell-Free Massive MIMO
+authors:
+  - Bin Yang
+  - Wei Wang
+  - Wei-Zheng Zhang
+  - Wei Zhang
+year: 2026
+venue: IEEE Transactions on Wireless Communications
+abstract: Resource allocation in user-centric cell-free (UC-CF) massive multiple-input multiple-output (MIMO) systems remains challenging because existing methods often require global instantaneous channel state information (CSI) at the central controller (CC), resulting in frequent CSI reporting and substantial backhaul overhead. To address this issue, this paper constructs a radio map as a network surrogate that predicts the achievable downlink rates of user equipment (UEs) from their positions, under dynamic access point (AP) selection and power allocation strategies. The established radio map enables the input resource allocation variables to be optimized for desired rate objectives without using instantaneous CSI as an input. The technical contributions are threefold. First, we target the more challenging task of rate prediction rather than pathloss prediction. To this end, we adopt a divide-and-conquer strategy that decomposes rate prediction into signal and interference power predictions, where two dedicated models are first pretrained, then integrated and fine-tuned. Second, unlike prior image-based pipelines that assume fixed connections, we employ a graph-based representation where APs and UEs form a bipartite graph. This naturally captures dynamic AP-UE associations, enabling the radio map to adapt to varying network configurations. Third, physics-informed message passing and Transformer-empowered message aggregation are introduced into graph neural networks (GNNs) to accurately capture the heterogeneous influences of neighboring nodes on each target UE. Simulations on the DeepMIMO dataset demonstrate that the built radio map significantly outperforms state-of-the-art (SOTA) methods in rate prediction accuracy across various signal-to-noise ratio (SNR) regimes and UE densities. The proposed framework provides an interpretable, scalable, and accurate surrogate for predictive resource allocation in UC-CF networks.
+tldr: ''    # TODO: maintainer verify
+links:
+  pdf: https://doi.org/10.1109/twc.2026.3755215
+  doi: 10.1109/TWC.2026.3755215
+subfield: pathloss-prediction  # TODO: maintainer verify
+method_family: learning-based  # TODO: maintainer verify
+method_detail:
+  - Transformer  # TODO: maintainer verify
+  - GNN  # TODO: maintainer verify
+task:
+  - pathloss-prediction  # TODO: maintainer verify
+  - REM-construction  # TODO: maintainer verify
+input_modality: sparse-measurements  # TODO: maintainer verify
+environment: outdoor  # TODO: maintainer verify
+dimensionality: 2D  # TODO: maintainer verify
+supervision: supervised  # TODO: maintainer verify
+is_milestone: false  # TODO: maintainer verify
+tags: []  # TODO: maintainer verify
+# first_affiliation:  # TODO: maintainer verify — first author's institution id from data/institutions.yml (Atlas map)
+added_date: '2026-12-07'

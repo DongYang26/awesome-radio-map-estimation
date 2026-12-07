@@ -1,0 +1,27 @@
+id: a-fcn-based-signal-extraction-for-spectrum-sensing-with-cons
+title: A FCN-based signal extraction for spectrum sensing with considering simultaneously parameters estimation
+authors:
+  - Shi-Kai Chen
+  - Da-Peng Li
+  - Chai-Xu Rong
+year: 2021
+venue: International Conference on Network, Communication and Computing
+abstract: 'In this paper, An end-to-end, pixels-to-pixels deep learning method of signal extraction and parameters estimation for spectrum sensing was developed. A novel spectrum density map was designed for counting signal number at each time, computing signal-to-noise ratio(SNR) and extracting signal area jointly. The density map would be estimated by a Fully Convolutional Networks (FCN) which can accept arbitrary size input and produce corresponding sized output. The strengths of pixels-to-pixels, Multi-Task learning of FCN were leveraged by designing a special label combining three types of information: the pixels-to-pixels signal area, the signal number and the SNR at each time. We adapt feature extraction network (Vggnet-19) into fully convolutional networks to train a highly effective signal extraction detector which achieves high accuracy in spectrum detection and parameters estimation compared with CNN-based signal extraction approach. Evaluation the presented approach on our datasets, the model demonstrates effectiveness and robustness and the MIOU, pixel accuracy achieve 96.4% and 99% respectively.'
+tldr: ''    # TODO: maintainer verify
+links:
+  doi: 10.1145/3510513.3510526
+subfield: REM  # TODO: maintainer verify
+method_family: learning-based  # TODO: maintainer verify
+method_detail:
+  - CNN  # TODO: maintainer verify
+task:
+  - spectrum-occupancy  # TODO: maintainer verify
+input_modality: sparse-measurements  # TODO: maintainer verify
+environment: outdoor  # TODO: maintainer verify
+dimensionality: 2D  # TODO: maintainer verify
+supervision: supervised  # TODO: maintainer verify
+citations: 1
+is_milestone: false  # TODO: maintainer verify
+tags: []  # TODO: maintainer verify
+# first_affiliation:  # TODO: maintainer verify — first author's institution id from data/institutions.yml (Atlas map)
+added_date: '2026-12-07'

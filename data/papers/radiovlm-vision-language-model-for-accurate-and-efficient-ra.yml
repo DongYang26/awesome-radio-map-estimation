@@ -1,0 +1,30 @@
+id: radiovlm-vision-language-model-for-accurate-and-efficient-ra
+title: 'RadioVLM: Vision-Language Model for Accurate and Efficient Radio Map Prediction'
+authors:
+  - Yuxuan Li
+  - Kun-Yang Sun
+  - Zhen-Yu Tao
+  - Wen Wang
+  - Yong-Ming Huang
+  - Xiao-Hu You
+year: 2026
+venue: 2026 IEEE 103rd Vehicular Technology Conference (VTC2026-Spring)
+abstract: As a crucial method for wireless network modeling and management, radio map prediction has attracted intensive attention in recent years. By accurately predicting pathloss patterns from geographical maps, it enables the construction of an accurate digital replica of the transmission environment, which serves as a fundamental component for various downstream tasks such as network planning, optimization, and digital twin-enabled intelligent network management. However, existing state-of-the-art (SOTA) methods predominantly rely on vision models directly adapted from the field of computer vision, while the extensive domain knowledge in wireless communications is not fully exploited. In this paper, we propose RadioVLM, a multi-modal vision-language model (VLM) for accurate and efficient radio map prediction. In addition to vision models, we utilize a light-weight large language model (LLM) to encode the domain knowledge descriptions, and fuse the extracted language-modal features together with the original vision-modal features through a cross-attention module. Therefore, the domain knowledge from the wireless environment can be effectively represented and leveraged to guide the training process. Meanwhile, since the text encoder is frozen, only a minimal number of additional parameters in the fusion module are required to be trained. Simulation results demonstrate that the proposed scheme significantly improves prediction accuracy with only limited increment in complexity.
+tldr: ''    # TODO: maintainer verify
+links:
+  doi: 10.1109/VTC2026-Spring68026.2026.11757798
+subfield: pathloss-prediction  # TODO: maintainer verify
+method_family: learning-based  # TODO: maintainer verify
+method_detail:
+  - other  # TODO: maintainer verify
+task:
+  - pathloss-prediction  # TODO: maintainer verify
+  - REM-construction  # TODO: maintainer verify
+input_modality: environment-map  # TODO: maintainer verify
+environment: outdoor  # TODO: maintainer verify
+dimensionality: 2D  # TODO: maintainer verify
+supervision: supervised  # TODO: maintainer verify
+is_milestone: false  # TODO: maintainer verify
+tags: []  # TODO: maintainer verify
+# first_affiliation:  # TODO: maintainer verify — first author's institution id from data/institutions.yml (Atlas map)
+added_date: '2026-12-07'

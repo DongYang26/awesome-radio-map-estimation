@@ -1,0 +1,26 @@
+id: sparse-radio-map-based-layout-tomographic-reconstruction
+title: Sparse Radio Map-based Layout Tomographic Reconstruction
+authors:
+  - Sora Watanabe
+  - Norisato Suga
+year: 2026
+venue: 2026 IEEE 103rd Vehicular Technology Conference (VTC2026-Spring)
+abstract: This paper proposes a radio map-based method for tomographic reconstruction of indoor layouts. Conventional RF-sensing-based tomographic reconstruction requires a large number of measurements, leading to high data-acquisition costs. To address this issue, we exploit a radio map, which represents the spatial distribution of received signal strength. The radio map reflects physical propagation characteristics such as shadowing and attenuation caused by obstacles, making it advantageous for tomographic reconstruction of indoor layouts. This study employs radio maps to reduce measurement costs and introduces deep learning to enable estimation from sparsely observed data, thereby maximizing the cost-reduction benefits of radio map utilization. Specifically, by utilizing a U-Net-based neural network, the proposed method achieves high-precision reconstruction of indoor layouts even from limited observational data. Numerical simulation results demonstrate that the proposed method achieves estimation accuracy exceeding that of a conventional method, while requiring fewer measurement points.
+tldr: ''    # TODO: maintainer verify
+links:
+  doi: 10.1109/VTC2026-Spring68026.2026.11757291
+subfield: REM  # TODO: maintainer verify
+method_family: learning-based  # TODO: maintainer verify
+method_detail:
+  - CNN  # TODO: maintainer verify
+task:
+  - REM-construction  # TODO: maintainer verify
+  - signal-strength-estimation  # TODO: maintainer verify
+input_modality: sparse-measurements  # TODO: maintainer verify
+environment: indoor  # TODO: maintainer verify
+dimensionality: 2D  # TODO: maintainer verify
+supervision: supervised  # TODO: maintainer verify
+is_milestone: false  # TODO: maintainer verify
+tags: []  # TODO: maintainer verify
+# first_affiliation:  # TODO: maintainer verify — first author's institution id from data/institutions.yml (Atlas map)
+added_date: '2026-12-07'

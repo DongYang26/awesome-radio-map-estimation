@@ -1,0 +1,32 @@
+id: genspectralm-3d-a-physics-informed-foundation-model-for-3-d-
+title: 'GenSpectraLM-3D: A Physics-Informed Foundation Model for 3-D Electromagnetic Spectrum Map Construction'
+authors:
+  - Yi-Fan Wei
+  - Xiao-Dong Liu
+  - Hao Zhang
+  - Yi-He Diao
+  - Hao Wu
+  - Lei Cao
+  - Fu-Hui Zhou
+  - Qi-Hui Wu
+year: 2026
+venue: IEEE Internet of Things Journal
+abstract: Accurate radio environment map (REM) construction is a fundamental enabler for intelligent spectrum management and communication systems operating in complex environments. However, existing model-based and data-driven approaches suffer from limited generalization under sparse measurements and high deployment costs in dynamic electromagnetic scenarios. In this article, we propose GenSpectraLM-3D, a large-model-driven framework for 3-D REM construction that integrates masked transformer pretraining with physics-informed neural network (PINN) constraints. The model is first pretrained in a self-supervised manner using large-scale data with high masking ratios, enabling it to learn general electromagnetic propagation patterns. To adapt to specific environments with limited measurements, a physics-informed few-shot fine-tuning strategy is designed, which embeds physical priors into the optimization process for enhancing robustness and data efficiency. Extensive simulations under significant data sparsity and complex conditions demonstrate that the proposed method consistently outperforms deep learning and traditional interpolation methods in terms of root-mean-squared error (RMSE), structural similarity (SSIM), peak signal-to-noise ratio (PSNR), 5-dB error-threshold accuracy, and absolute-error distribution. In particular, the proposed method achieves 84.82% grid-point accuracy within 5 dB and maintains a higher cumulative distribution in the small-error region. These results indicate that the proposed GenSpectraLM-3D provides an effective and scalable solution for high-fidelity REM construction, offering strong support for communication-aware perception and decision-making in intelligent communication systems.
+tldr: ''    # TODO: maintainer verify
+links:
+  doi: 10.1109/JIOT.2026.3739806
+subfield: spectrum-cartography  # TODO: maintainer verify
+method_family: interpolation  # TODO: maintainer verify
+method_detail:
+  - Transformer  # TODO: maintainer verify
+task:
+  - spectrum-cartography  # TODO: maintainer verify
+  - REM-construction  # TODO: maintainer verify
+input_modality: environment-map  # TODO: maintainer verify
+environment: outdoor  # TODO: maintainer verify
+dimensionality: 3D  # TODO: maintainer verify
+supervision: self-supervised  # TODO: maintainer verify
+is_milestone: false  # TODO: maintainer verify
+tags: []  # TODO: maintainer verify
+# first_affiliation:  # TODO: maintainer verify — first author's institution id from data/institutions.yml (Atlas map)
+added_date: '2026-12-07'

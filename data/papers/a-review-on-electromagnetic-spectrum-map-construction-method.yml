@@ -1,0 +1,39 @@
+id: a-review-on-electromagnetic-spectrum-map-construction-method
+title: 'A Review on Electromagnetic Spectrum Map Construction: Methods, Challenges, and System Integration for 6G'
+authors:
+  - Chenxiao Yu
+  - Mingyue Guo
+  - Qing Guo
+  - Dong-Wei Zhao
+  - Le-Chi Zhang
+  - Zhen-Yu Xu
+  - An-Jie Cao
+  - Jun-Teng Yang
+  - Wen-Sheng Lin
+  - Wen-Chi Cheng
+  - Qing-He Du
+  - Li-Xin Li
+year: 2026
+venue: Electronics
+abstract: As wireless networks evolve from 5G toward 6G, the complexity of the electromagnetic environment increases sharply. Spectrum usage expands significantly into millimetre-wave (mmWave) and terahertz (THz) high-frequency bands. Network node density and mobility increase markedly. Moreover, communication-sensing-computation functions are deeply integrated. Accurate, real-time, full-band Electromagnetic Spectrum Maps (ESMs) have become a core infrastructure for 6G spectrum situational awareness, Dynamic Spectrum Access (DSA), interference coordination, and Integrated Sensing and Communication (ISAC). However, while a growing body of recent work extends radio mapping to multi-band and temporal domains, the predominant focus of existing Radio Map research remains the two-dimensional spatial power distribution at a single fixed frequency—essentially a degenerate special case of ESM after the frequency and time dimensions are collapsed—and no existing survey unifies 3D spatial construction, time-varying prediction, and full 6G system integration under a shared 4D formalism. This paper focuses on the three core research dimensions of ESMs, i.e., 3D spatial ESM construction, dynamic time-varying ESM modelling and prediction, and ESM integration with 6G systems. Under a unified four-dimensional ESM framework (space × frequency × time × power), we clarify the hierarchical relationships among ESM/SEM/REM/Radio Map/Channel Knowledge Maps (CKMs). Then, we systematically review 3D ESM construction, dynamic ESM modelling and prediction, and the integration of ESM with CKM/Digital Twin Networks (DTNs)/ISAC. Finally, we identify five, core open problems that constrain the development of the field to provide a systematic reference for 6G intelligent spectrum management research.
+tldr: ''    # TODO: maintainer verify
+links:
+  pdf: https://www.mdpi.com/2079-9292/15/11/2439/pdf
+  doi: 10.3390/electronics15112439
+subfield: CKM  # TODO: maintainer verify
+method_family: learning-based  # TODO: maintainer verify
+method_detail:
+  - other  # TODO: maintainer verify
+task:
+  - spectrum-cartography  # TODO: maintainer verify
+  - channel-gain-prediction  # TODO: maintainer verify
+  - REM-construction  # TODO: maintainer verify
+input_modality: sparse-measurements  # TODO: maintainer verify
+environment: outdoor  # TODO: maintainer verify
+dimensionality: 3D  # TODO: maintainer verify
+supervision: supervised  # TODO: maintainer verify
+citations: 3
+is_milestone: false  # TODO: maintainer verify
+tags: []  # TODO: maintainer verify
+# first_affiliation:  # TODO: maintainer verify — first author's institution id from data/institutions.yml (Atlas map)
+added_date: '2026-12-07'

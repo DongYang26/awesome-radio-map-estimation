@@ -1,0 +1,32 @@
+id: wide-area-spectrum-sensing-for-space-targets-based-on-low-ea
+title: 'Wide-Area Spectrum Sensing for Space Targets Based on Low-Earth Orbit Satellite Constellations: A SRFlow Model for Electromagnetic Spectrum Map Reconstruction'
+authors:
+  - You Fu
+  - You-Chen Fan
+  - Liu Yi
+  - Shun-Hu Hou
+  - Yu-Fei Niu
+  - Sheng-Liang Fang
+year: 2025
+venue: Remote Sensing
+abstract: To address the need for wide-area electromagnetic spectrum sensing of space targets from sparse Low-Earth Orbit constellation observations, this paper proposes SRFlow, a flow-matching generative model. We first construct a high-fidelity dataset covering diverse scenarios via STK-MATLAB co-simulation. By integrating multi-source priors and an iterative measurement injection strategy, SRFlow achieves high-quality reconstruction of full spectrum maps from sparse measurements. Experiments demonstrate that SRFlow significantly outperforms state-of-the-art baselines, including the physics-informed diffusion model RMDM, in both reconstruction accuracy (NMSE/SSIM) and computational efficiency (parameters/inference time), under both known and unknown target-position conditions. Moreover, it trains nearly an order of magnitude faster than diffusion models. This work contributes the first dedicated dataset for space-based spectrum sensing, introduces the accurate and efficient SRFlow model, and establishes a rigorous benchmark for future research.
+tldr: ''    # TODO: maintainer verify
+links:
+  pdf: https://www.mdpi.com/2072-4292/18/1/11/pdf?version=1766158012
+  doi: 10.3390/rs18010011
+subfield: spectrum-cartography  # TODO: maintainer verify
+method_family: learning-based  # TODO: maintainer verify
+method_detail:
+  - Diffusion  # TODO: maintainer verify
+task:
+  - spectrum-occupancy  # TODO: maintainer verify
+  - spectrum-cartography  # TODO: maintainer verify
+input_modality: sparse-measurements  # TODO: maintainer verify
+environment: outdoor  # TODO: maintainer verify
+dimensionality: 2D  # TODO: maintainer verify
+supervision: supervised  # TODO: maintainer verify
+citations: 1
+is_milestone: false  # TODO: maintainer verify
+tags: []  # TODO: maintainer verify
+# first_affiliation:  # TODO: maintainer verify — first author's institution id from data/institutions.yml (Atlas map)
+added_date: '2026-12-07'
