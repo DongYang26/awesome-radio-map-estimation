@@ -1,0 +1,28 @@
+id: bidirectional-neural-radio-frequency-radiance-fields-for-6-d
+title: Bidirectional Neural Radio-Frequency Radiance Fields for 6-D Channel Knowledge Map Construction
+authors:
+  - Jia-Ni Wu
+  - Jun-Cong Zhou
+  - Yi-Long Chen
+  - Rui Zhang
+  - Jie Xu
+year: 2026
+venue: IEEE Wireless Communications Letters
+abstract: This letter studies the construction of six-dimensional (6D) any-to-any (X2X) channel state information (CSI) maps, a specific type of channel knowledge map (CKM), for single-input multiple-output (SIMO) systems with varying transmitter (Tx) and receiver (Rx) locations, using limited measurements. We propose a novel bidirectional neural radio-frequency radiance field (BiNeRF2) method. Specifically, the SIMO channel is characterized based on a last-bounce propagation model, where an explicit physical model is employed to describe the last-bounce propagation, while an implicit BiNeRF2 model is used to capture the preceding propagation toward the last-interaction point. In the BiNeRF2 model, propagation-related parameters are learned by a neural network from spatial and bidirectional angular geometric information. Experiments in indoor environments demonstrate that BiNeRF2 outperforms neural radio-frequency radiance fields (NeRF2) and wireless radiation field Gaussian splatting (WRF-GS) in 3D settings, while providing competitive 6D prediction accuracy and low inference latency.
+tldr: ''    # TODO: maintainer verify
+links:
+  doi: 10.1109/LWC.2026.3736792
+subfield: CKM  # TODO: maintainer verify
+method_family: learning-based  # TODO: maintainer verify
+method_detail:
+  - INR  # TODO: maintainer verify
+task:
+  - channel-gain-prediction  # TODO: maintainer verify
+input_modality: sparse-measurements  # TODO: maintainer verify
+environment: indoor  # TODO: maintainer verify
+dimensionality: 3D  # TODO: maintainer verify
+supervision: supervised  # TODO: maintainer verify
+is_milestone: false  # TODO: maintainer verify
+tags: []  # TODO: maintainer verify
+# first_affiliation:  # TODO: maintainer verify — first author's institution id from data/institutions.yml (Atlas map)
+added_date: '2026-12-07'

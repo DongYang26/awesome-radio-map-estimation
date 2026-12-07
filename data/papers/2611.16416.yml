@@ -1,0 +1,29 @@
+id: '2611.16416'
+title: Synergizing Data-Driven Learning and Physical Rendering for Radio Map Prediction
+authors:
+  - Jun-Yu Jiang
+  - Jing Wang
+  - Yan-Tao Wang
+  - Xin-Hao Li
+  - Yi Zhang
+  - Guang-Xu Zhu
+  - Bin Wang
+year: 2026
+abstract: Accurate urban radio map prediction is challenging due to complex building geometries and sophisticated electromagnetic interactions. To address this, we propose a data- and physics-driven framework that decouples wave propagation from environmental feature extraction. The core idea is to predict a sparse set of low-dimensional Secondary Reradiation Points (SRPs), which, together with a closed-form renderer deduced from electromagnetic theory, yields the final radio map. By learning these SRPs end-to-end rather than directly regressing the high-dimensional map, the neural network focuses on a compact physical parameterization, significantly improving accuracy and generalization. Numerical experiments demonstrate that our framework outperforms all seven baselines and consistently yields the lowest errors across all building-coverage quintiles, underscoring its robustness in dense, heavily obstructed urban environments.
+tldr: ''    # TODO: maintainer verify
+links:
+  arxiv: https://arxiv.org/abs/2611.16416
+subfield: REM  # TODO: maintainer verify
+method_family: learning-based  # TODO: maintainer verify
+method_detail:
+  - other  # TODO: maintainer verify
+task:
+  - REM-construction  # TODO: maintainer verify
+input_modality: sparse-measurements  # TODO: maintainer verify
+environment: outdoor  # TODO: maintainer verify
+dimensionality: 2D  # TODO: maintainer verify
+supervision: supervised  # TODO: maintainer verify
+is_milestone: false  # TODO: maintainer verify
+tags: []  # TODO: maintainer verify
+# first_affiliation:  # TODO: maintainer verify — first author's institution id from data/institutions.yml (Atlas map)
+added_date: '2026-12-07'

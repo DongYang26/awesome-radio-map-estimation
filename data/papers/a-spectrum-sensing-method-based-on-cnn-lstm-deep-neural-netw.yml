@@ -1,0 +1,29 @@
+id: a-spectrum-sensing-method-based-on-cnn-lstm-deep-neural-netw
+title: A Spectrum Sensing Method Based on CNN-LSTM Deep Neural Network
+authors:
+  - Shu-Jian Zhang
+  - Zhan Xu
+  - Lu Tian
+  - Xiaolong Yang
+year: 2021
+venue: IEEE International Conference on Network Infrastructure and Digital Content
+abstract: Spectrum sensing can effectively improve the low utilization of spectrum resources and is one of the crucial components of cognitive radio networks. This paper proposes a Convolutional Neural Network (CNN) and Long Short-Term Memory (LSTM) network cascaded spectrum sensing model. The model uses CNN to analyze the Short-Time Fourier transform spectrogram of the blind signal. Then the generated feature vector or feature map is passed to the LSTM according to the timestamp. Finally, it detects a signal in a specific spectrum and classifies the signal type to identify multiple signals accurately. The neural network model improves the detection probability by simultaneously acquiring the spatial and temporal characteristics of the blind signal. The experimental results show that the method in this paper can detect a variety of signals with higher detection probability within a wide range of SNR, especially under the condition of low SNR.
+tldr: ''    # TODO: maintainer verify
+links:
+  doi: 10.1109/IC-NIDC54101.2021.9660470
+subfield: REM  # TODO: maintainer verify
+method_family: learning-based  # TODO: maintainer verify
+method_detail:
+  - RNN  # TODO: maintainer verify
+  - CNN  # TODO: maintainer verify
+task:
+  - spectrum-occupancy  # TODO: maintainer verify
+input_modality: sparse-measurements  # TODO: maintainer verify
+environment: outdoor  # TODO: maintainer verify
+dimensionality: 2D  # TODO: maintainer verify
+supervision: supervised  # TODO: maintainer verify
+citations: 3
+is_milestone: false  # TODO: maintainer verify
+tags: []  # TODO: maintainer verify
+# first_affiliation:  # TODO: maintainer verify — first author's institution id from data/institutions.yml (Atlas map)
+added_date: '2026-12-07'
