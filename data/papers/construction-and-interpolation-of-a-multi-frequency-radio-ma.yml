@@ -1,0 +1,31 @@
+id: construction-and-interpolation-of-a-multi-frequency-radio-ma
+title: Construction and Interpolation of a Multi-frequency Radio Map
+authors:
+  - A. Haniz
+  - G. Tran
+  - K. Sakaguchi
+  - J. Takada
+  - Toshihiro Yamaguchi
+  - T. Mitsui
+  - S. Arata
+year: 2019
+venue: 2019 International Conference on Robotics,Electrical and Signal Processing Techniques (ICREST)
+abstract: A radio map can be generally defined as a database which contains comprehensive information of radio propagation channel parameters. Due to local spectrum regulations, radio map operators may be unable to transmit radio waves at certain frequency bands, thus preventing the construction of radio maps through direct measurements. This paper proposes a regression-based method to predict the radio map at an arbitrary center frequency using a multi-frequency radio map. A measurement campaign was conducted in a university campus, where radio maps at two center frequencies were utilized to predict the radio map at a different frequency. Results showed that the proposed technique could achieve a root mean squared error (RMSE) of about 2:5 dB on average, which is roughly 5 dB lower than the RMSE when using conventional techniques.
+tldr: ''    # TODO: maintainer verify
+links:
+  doi: 10.1109/ICREST.2019.8644474
+subfield: REM  # TODO: maintainer verify
+method_family: interpolation  # TODO: maintainer verify
+method_detail:
+  - other  # TODO: maintainer verify
+task:
+  - REM-construction  # TODO: maintainer verify
+input_modality: sparse-measurements  # TODO: maintainer verify
+environment: outdoor  # TODO: maintainer verify
+dimensionality: 2D  # TODO: maintainer verify
+supervision: supervised  # TODO: maintainer verify
+citations: 4
+is_milestone: false  # TODO: maintainer verify
+tags: []  # TODO: maintainer verify
+# first_affiliation:  # TODO: maintainer verify — first author's institution id from data/institutions.yml (Atlas map)
+added_date: '2026-12-28'
