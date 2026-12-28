@@ -1,0 +1,32 @@
+id: physnet-physics-inspired-spectral-spatial-decoupled-attentio
+title: 'PhySNet: Physics-Inspired Spectral–Spatial Decoupled Attention for Radio Map Estimation'
+authors:
+  - Chunyan Qiu
+  - Kang-Jun Liu
+  - Song-Feng Zhong
+  - Yu Zhang
+  - Xin-Huai Wang
+  - Ke Chen
+year: 2026
+venue: IEEE Communications Letters
+abstract: Radio map estimation (RME) plays a critical role in spectrum management and network planning for 5G and beyond. In dense urban environments, however, the received signal strength (RSS) exhibits complex multi-scale characteristics, where smooth large-scale path loss coexists with sharp local variations caused by geometry-induced line-of-sight/non-line-of-sight (LOS/NLOS) transitions. Such heterogeneity poses a significant challenge for RME, especially under sparse sampling conditions. Existing interpolation- and learning-based methods often suffer from severe performance degradation, as they lack intrinsic physical propagation priors to effectively model these heterogeneous patterns. To address this challenge, we propose PhySNet, a physics-inspired framework that explicitly disentangles large-scale trends and local variations through FFT-based spectral decomposition. The resulting decoupled components are then utilized as physics-guided queries in a novel Spectral Cross-Window Attention (SCWA) mechanism, enabling efficient spatial feature aggregation. Subsequently, a spatially aware fusion network further refines the aggregated features by incorporating local environmental semantics. Experimental results on ray-tracing-based urban simulation datasets demonstrate that PhySNet consistently outperforms state-of-the-art methods in terms of RMSE and spatial consistency, offering a robust and scalable solution for rapid radio map construction in complex electromagnetic environments.
+tldr: ''    # TODO: maintainer verify
+links:
+  doi: 10.1109/LCOMM.2026.3705413
+subfield: pathloss-prediction  # TODO: maintainer verify
+method_family: model-based  # TODO: maintainer verify
+method_detail:
+  - ray-tracing  # TODO: maintainer verify
+task:
+  - pathloss-prediction  # TODO: maintainer verify
+  - REM-construction  # TODO: maintainer verify
+  - signal-strength-estimation  # TODO: maintainer verify
+input_modality: sparse-measurements  # TODO: maintainer verify
+environment: outdoor  # TODO: maintainer verify
+dimensionality: 2D  # TODO: maintainer verify
+supervision: supervised  # TODO: maintainer verify
+citations: 2
+is_milestone: false  # TODO: maintainer verify
+tags: []  # TODO: maintainer verify
+# first_affiliation:  # TODO: maintainer verify — first author's institution id from data/institutions.yml (Atlas map)
+added_date: '2026-12-28'

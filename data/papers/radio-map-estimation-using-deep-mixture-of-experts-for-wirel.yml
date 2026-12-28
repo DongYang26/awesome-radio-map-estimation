@@ -1,0 +1,27 @@
+id: radio-map-estimation-using-deep-mixture-of-experts-for-wirel
+title: Radio Map Estimation Using Deep Mixture-of-Experts for Wireless Coverage Analysis
+authors:
+  - Mahmoud Mohamed Elshahed
+  - O. Awad
+  - Mahmoud Abdelaziz
+year: 2026
+venue: Novel Intelligent and Leading Emerging Sciences Conference
+abstract: Accurate radio map estimation and wireless coverage estimation are critical for network planning in complex urban environments characterized by diverse propagation conditions. While convolutional neural networks (CNNs) provide efficient solutions, their reliance on a single global model limits their ability to capture spatial variability in signal propagation. In contrast, traditional techniques such as ray tracing achieve high accuracy but at a significantly higher computational cost. This paper proposes a Mixture-of-Experts (MoE) framework in which multiple convolutional experts learn distinct propagation patterns and are combined through a gating mechanism. This design enables improved modeling of environmental variability while maintaining a model complexity comparable to the baseline CNN in terms of the number of parameters. Experimental results on the RadioMapSeer dataset show that the proposed method reduces the mean squared error (MSE) by 11.24% compared to a baseline CNN. In addition, the proposed MoE framework achieves a notable reduction in inference time, demonstrating improved computational efficiency alongside enhanced accuracy in radio map estimation.
+tldr: ''    # TODO: maintainer verify
+links:
+  doi: 10.1109/NILES71013.2026.11817641
+subfield: REM  # TODO: maintainer verify
+method_family: model-based  # TODO: maintainer verify
+method_detail:
+  - CNN  # TODO: maintainer verify
+  - ray-tracing  # TODO: maintainer verify
+task:
+  - REM-construction  # TODO: maintainer verify
+input_modality: sparse-measurements  # TODO: maintainer verify
+environment: outdoor  # TODO: maintainer verify
+dimensionality: 2D  # TODO: maintainer verify
+supervision: supervised  # TODO: maintainer verify
+is_milestone: false  # TODO: maintainer verify
+tags: []  # TODO: maintainer verify
+# first_affiliation:  # TODO: maintainer verify — first author's institution id from data/institutions.yml (Atlas map)
+added_date: '2026-12-28'

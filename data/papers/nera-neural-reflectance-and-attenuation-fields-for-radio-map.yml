@@ -1,0 +1,28 @@
+id: nera-neural-reflectance-and-attenuation-fields-for-radio-map
+title: 'NeRA: Neural Reflectance and Attenuation Fields for Radio Map Reconstruction'
+authors:
+  - Yutao Li
+  - Yancheng Wang
+  - Chuan Huang
+year: 2024
+venue: 2024 IEEE 100th Vehicular Technology Conference (VTC2024-Fall)
+abstract: This paper studies the radio map reconstruction by exploiting the point cloud environmental information. We propose a deep-learning-based model, named Neural Reflectance and Attenuation Fields (NeRA), to represent the attenuation and the reflectance functions to describe the influence of the environment on electromagnetic waves. NeRA learns these two functions directly from the voxelized point cloud of the real environment using three multilayer perceptrons (MLPs) and involves the real reflecting process in the neural network cost function design. NeRA models interactions between the radio frequency (RF) signal and the environment by learning and utilizing the reflectance and attenuation fields, which enables NeRA to reconstruct the radio map precisely even in the scene where both the transmitter and receiver are movable. Experiments show that NeRA outperforms Neural Radio-Frequency Radiance Fields (NeRF2) and traditional ray-tracing methods in reconstructing radio maps with less training data, achieving a 0.6 dB (26%) improvement in mean absolute error compared to NeRF2 when trained with only 20% of the measured data.
+tldr: ''    # TODO: maintainer verify
+links:
+  doi: 10.1109/VTC2024-Fall63153.2024.10757803
+subfield: REM  # TODO: maintainer verify
+method_family: model-based  # TODO: maintainer verify
+method_detail:
+  - INR  # TODO: maintainer verify
+  - ray-tracing  # TODO: maintainer verify
+task:
+  - REM-construction  # TODO: maintainer verify
+input_modality: sparse-measurements  # TODO: maintainer verify
+environment: outdoor  # TODO: maintainer verify
+dimensionality: 2D  # TODO: maintainer verify
+supervision: supervised  # TODO: maintainer verify
+citations: 9
+is_milestone: false  # TODO: maintainer verify
+tags: []  # TODO: maintainer verify
+# first_affiliation:  # TODO: maintainer verify — first author's institution id from data/institutions.yml (Atlas map)
+added_date: '2026-12-28'
